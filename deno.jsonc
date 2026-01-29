@@ -1,0 +1,22 @@
+{
+  "tasks": {
+    "dev": "deno run --watch main.ts",
+    "test": "deno test --allow-read --allow-write --allow-run",
+    "scan": "deno run --allow-read referenced_files.ts"
+  },
+  "imports": {
+    "@cliffy/command": "jsr:@cliffy/command@1.0.0-rc.8",
+    "@david/dax": "jsr:@david/dax@^0.44.2",
+    "@std/assert": "jsr:@std/assert@1",
+    "@std/fmt": "jsr:@std/fmt@^1.0.9",
+    "@std/fs": "jsr:@std/fs@1.0.22",
+    "@std/jsonc": "jsr:@std/jsonc@^1.0.2",
+    "@std/path": "jsr:@std/path@^1.1.4"
+  },
+  "fmt": {
+    "semiColons": false
+  },
+  "lint": {
+    "rules": { "exclude": ["verbatim-module-syntax", "no-import-prefix"] }
+  }
+}
